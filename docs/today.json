@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T10:41:10+05:30",
+  "updated_at": "2026-11-30T16:01:04+05:30",
   "cities": {
     "cuttack": {
       "name_en": "Cuttack",
@@ -10,18 +10,18 @@
         "label_en": "Market rate",
         "label_or": "ବଜାର ଦର"
       },
-      "gold_24k_1g": 12813,
-      "gold_22k_1g": 11745,
-      "gold_18k_1g": 9610,
-      "buy_24k_1g": 12429,
-      "buy_22k_1g": 11393,
-      "buy_18k_1g": 8969,
-      "silver_1kg": 162000,
+      "gold_24k_1g": 12704,
+      "gold_22k_1g": 11645,
+      "gold_18k_1g": 9528,
+      "buy_24k_1g": 12323,
+      "buy_22k_1g": 11296,
+      "buy_18k_1g": 8893,
+      "silver_1kg": 158000,
       "change": {
-        "gold_24k_1g": 28,
-        "gold_22k_1g": 25,
-        "gold_18k_1g": 21,
-        "silver_1kg": 2000
+        "gold_24k_1g": -81,
+        "gold_22k_1g": -75,
+        "gold_18k_1g": -61,
+        "silver_1kg": -2000
       }
     },
     "bhubaneswar": {
@@ -32,18 +32,18 @@
         "label_en": "Market rate",
         "label_or": "ବଜାର ଦର"
       },
-      "gold_24k_1g": 12813,
-      "gold_22k_1g": 11745,
-      "gold_18k_1g": 9610,
-      "buy_24k_1g": 12429,
-      "buy_22k_1g": 11393,
-      "buy_18k_1g": 8969,
-      "silver_1kg": 162000,
+      "gold_24k_1g": 12704,
+      "gold_22k_1g": 11645,
+      "gold_18k_1g": 9528,
+      "buy_24k_1g": 12323,
+      "buy_22k_1g": 11296,
+      "buy_18k_1g": 8893,
+      "silver_1kg": 158000,
       "change": {
-        "gold_24k_1g": 28,
-        "gold_22k_1g": 25,
-        "gold_18k_1g": 21,
-        "silver_1kg": 2000
+        "gold_24k_1g": -81,
+        "gold_22k_1g": -75,
+        "gold_18k_1g": -61,
+        "silver_1kg": -2000
       }
     },
     "berhampur": {
@@ -54,18 +54,18 @@
         "label_en": "Market rate",
         "label_or": "ବଜାର ଦର"
       },
-      "gold_24k_1g": 12813,
-      "gold_22k_1g": 11745,
-      "gold_18k_1g": 9610,
-      "buy_24k_1g": 12429,
-      "buy_22k_1g": 11393,
-      "buy_18k_1g": 8969,
-      "silver_1kg": 162000,
+      "gold_24k_1g": 12704,
+      "gold_22k_1g": 11645,
+      "gold_18k_1g": 9528,
+      "buy_24k_1g": 12323,
+      "buy_22k_1g": 11296,
+      "buy_18k_1g": 8893,
+      "silver_1kg": 158000,
       "change": {
-        "gold_24k_1g": 28,
-        "gold_22k_1g": 25,
-        "gold_18k_1g": 21,
-        "silver_1kg": 2000
+        "gold_24k_1g": -81,
+        "gold_22k_1g": -75,
+        "gold_18k_1g": -61,
+        "silver_1kg": -2000
       }
     },
     "sambalpur": {
@@ -76,18 +76,18 @@
         "label_en": "Market rate",
         "label_or": "ବଜାର ଦର"
       },
-      "gold_24k_1g": 12813,
-      "gold_22k_1g": 11745,
-      "gold_18k_1g": 9610,
-      "buy_24k_1g": 12429,
-      "buy_22k_1g": 11393,
-      "buy_18k_1g": 8969,
-      "silver_1kg": 162000,
+      "gold_24k_1g": 12704,
+      "gold_22k_1g": 11645,
+      "gold_18k_1g": 9528,
+      "buy_24k_1g": 12323,
+      "buy_22k_1g": 11296,
+      "buy_18k_1g": 8893,
+      "silver_1kg": 158000,
       "change": {
-        "gold_24k_1g": 28,
-        "gold_22k_1g": 25,
-        "gold_18k_1g": 21,
-        "silver_1kg": 2000
+        "gold_24k_1g": -81,
+        "gold_22k_1g": -75,
+        "gold_18k_1g": -61,
+        "silver_1kg": -2000
       }
     },
     "balasore": {
@@ -98,18 +98,18 @@
         "label_en": "Market rate",
         "label_or": "ବଜାର ଦର"
       },
-      "gold_24k_1g": 12813,
-      "gold_22k_1g": 11745,
-      "gold_18k_1g": 9610,
-      "buy_24k_1g": 12429,
-      "buy_22k_1g": 11393,
-      "buy_18k_1g": 8969,
-      "silver_1kg": 162000,
+      "gold_24k_1g": 12704,
+      "gold_22k_1g": 11645,
+      "gold_18k_1g": 9528,
+      "buy_24k_1g": 12323,
+      "buy_22k_1g": 11296,
+      "buy_18k_1g": 8893,
+      "silver_1kg": 158000,
       "change": {
-        "gold_24k_1g": 28,
-        "gold_22k_1g": 25,
-        "gold_18k_1g": 21,
-        "silver_1kg": 2000
+        "gold_24k_1g": -81,
+        "gold_22k_1g": -75,
+        "gold_18k_1g": -61,
+        "silver_1kg": -2000
       }
     },
     "rourkela": {
@@ -120,18 +120,18 @@
         "label_en": "Market rate",
         "label_or": "ବଜାର ଦର"
       },
-      "gold_24k_1g": 12813,
-      "gold_22k_1g": 11745,
-      "gold_18k_1g": 9610,
-      "buy_24k_1g": 12429,
-      "buy_22k_1g": 11393,
-      "buy_18k_1g": 8969,
-      "silver_1kg": 162000,
+      "gold_24k_1g": 12704,
+      "gold_22k_1g": 11645,
+      "gold_18k_1g": 9528,
+      "buy_24k_1g": 12323,
+      "buy_22k_1g": 11296,
+      "buy_18k_1g": 8893,
+      "silver_1kg": 158000,
       "change": {
-        "gold_24k_1g": 28,
-        "gold_22k_1g": 25,
-        "gold_18k_1g": 21,
-        "silver_1kg": 2000
+        "gold_24k_1g": -81,
+        "gold_22k_1g": -75,
+        "gold_18k_1g": -61,
+        "silver_1kg": -2000
       }
     },
     "puri": {
@@ -142,18 +142,18 @@
         "label_en": "Market rate",
         "label_or": "ବଜାର ଦର"
       },
-      "gold_24k_1g": 12813,
-      "gold_22k_1g": 11745,
-      "gold_18k_1g": 9610,
-      "buy_24k_1g": 12429,
-      "buy_22k_1g": 11393,
-      "buy_18k_1g": 8969,
-      "silver_1kg": 162000,
+      "gold_24k_1g": 12704,
+      "gold_22k_1g": 11645,
+      "gold_18k_1g": 9528,
+      "buy_24k_1g": 12323,
+      "buy_22k_1g": 11296,
+      "buy_18k_1g": 8893,
+      "silver_1kg": 158000,
       "change": {
-        "gold_24k_1g": 28,
-        "gold_22k_1g": 25,
-        "gold_18k_1g": 21,
-        "silver_1kg": 2000
+        "gold_24k_1g": -81,
+        "gold_22k_1g": -75,
+        "gold_18k_1g": -61,
+        "silver_1kg": -2000
       }
     },
     "angul": {
@@ -164,18 +164,18 @@
         "label_en": "Market rate",
         "label_or": "ବଜାର ଦର"
       },
-      "gold_24k_1g": 12813,
-      "gold_22k_1g": 11745,
-      "gold_18k_1g": 9610,
-      "buy_24k_1g": 12429,
-      "buy_22k_1g": 11393,
-      "buy_18k_1g": 8969,
-      "silver_1kg": 162000,
+      "gold_24k_1g": 12704,
+      "gold_22k_1g": 11645,
+      "gold_18k_1g": 9528,
+      "buy_24k_1g": 12323,
+      "buy_22k_1g": 11296,
+      "buy_18k_1g": 8893,
+      "silver_1kg": 158000,
       "change": {
-        "gold_24k_1g": 28,
-        "gold_22k_1g": 25,
-        "gold_18k_1g": 21,
-        "silver_1kg": 2000
+        "gold_24k_1g": -81,
+        "gold_22k_1g": -75,
+        "gold_18k_1g": -61,
+        "silver_1kg": -2000
       }
     }
   }
