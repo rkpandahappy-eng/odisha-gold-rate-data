@@ -1113,6 +1113,59 @@
           "silver_1kg": 163000
         }
       }
+    },
+    {
+      "date": "2026-12-10",
+      "cities": {
+        "cuttack": {
+          "gold_24k_1g": 13102,
+          "gold_22k_1g": 12010,
+          "gold_18k_1g": 9827,
+          "silver_1kg": 163000
+        },
+        "bhubaneswar": {
+          "gold_24k_1g": 13102,
+          "gold_22k_1g": 12010,
+          "gold_18k_1g": 9827,
+          "silver_1kg": 163000
+        },
+        "berhampur": {
+          "gold_24k_1g": 13102,
+          "gold_22k_1g": 12010,
+          "gold_18k_1g": 9827,
+          "silver_1kg": 163000
+        },
+        "sambalpur": {
+          "gold_24k_1g": 13102,
+          "gold_22k_1g": 12010,
+          "gold_18k_1g": 9827,
+          "silver_1kg": 163000
+        },
+        "balasore": {
+          "gold_24k_1g": 13102,
+          "gold_22k_1g": 12010,
+          "gold_18k_1g": 9827,
+          "silver_1kg": 163000
+        },
+        "rourkela": {
+          "gold_24k_1g": 13102,
+          "gold_22k_1g": 12010,
+          "gold_18k_1g": 9827,
+          "silver_1kg": 163000
+        },
+        "puri": {
+          "gold_24k_1g": 13102,
+          "gold_22k_1g": 12010,
+          "gold_18k_1g": 9827,
+          "silver_1kg": 163000
+        },
+        "angul": {
+          "gold_24k_1g": 13102,
+          "gold_22k_1g": 12010,
+          "gold_18k_1g": 9827,
+          "silver_1kg": 163000
+        }
+      }
     }
   ]
 }
