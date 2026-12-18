@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:01:07+05:30",
+  "updated_at": "2026-12-19T03:28:34+05:30",
   "cities": {
     "cuttack": {
       "name_en": "Cuttack",
@@ -18,9 +18,9 @@
       "buy_18k_1g": 8915,
       "silver_1kg": 155000,
       "change": {
-        "gold_24k_1g": -28,
-        "gold_22k_1g": -25,
-        "gold_18k_1g": -21,
+        "gold_24k_1g": 0,
+        "gold_22k_1g": 0,
+        "gold_18k_1g": 0,
         "silver_1kg": 0
       }
     },
@@ -40,9 +40,9 @@
       "buy_18k_1g": 8915,
       "silver_1kg": 155000,
       "change": {
-        "gold_24k_1g": -28,
-        "gold_22k_1g": -25,
-        "gold_18k_1g": -21,
+        "gold_24k_1g": 0,
+        "gold_22k_1g": 0,
+        "gold_18k_1g": 0,
         "silver_1kg": 0
       }
     },
@@ -62,9 +62,9 @@
       "buy_18k_1g": 8915,
       "silver_1kg": 155000,
       "change": {
-        "gold_24k_1g": -28,
-        "gold_22k_1g": -25,
-        "gold_18k_1g": -21,
+        "gold_24k_1g": 0,
+        "gold_22k_1g": 0,
+        "gold_18k_1g": 0,
         "silver_1kg": 0
       }
     },
@@ -84,9 +84,9 @@
       "buy_18k_1g": 8915,
       "silver_1kg": 155000,
       "change": {
-        "gold_24k_1g": -28,
-        "gold_22k_1g": -25,
-        "gold_18k_1g": -21,
+        "gold_24k_1g": 0,
+        "gold_22k_1g": 0,
+        "gold_18k_1g": 0,
         "silver_1kg": 0
       }
     },
@@ -106,9 +106,9 @@
       "buy_18k_1g": 8915,
       "silver_1kg": 155000,
       "change": {
-        "gold_24k_1g": -28,
-        "gold_22k_1g": -25,
-        "gold_18k_1g": -21,
+        "gold_24k_1g": 0,
+        "gold_22k_1g": 0,
+        "gold_18k_1g": 0,
         "silver_1kg": 0
       }
     },
@@ -128,9 +128,9 @@
       "buy_18k_1g": 8915,
       "silver_1kg": 155000,
       "change": {
-        "gold_24k_1g": -28,
-        "gold_22k_1g": -25,
-        "gold_18k_1g": -21,
+        "gold_24k_1g": 0,
+        "gold_22k_1g": 0,
+        "gold_18k_1g": 0,
         "silver_1kg": 0
       }
     },
@@ -150,9 +150,9 @@
       "buy_18k_1g": 8915,
       "silver_1kg": 155000,
       "change": {
-        "gold_24k_1g": -28,
-        "gold_22k_1g": -25,
-        "gold_18k_1g": -21,
+        "gold_24k_1g": 0,
+        "gold_22k_1g": 0,
+        "gold_18k_1g": 0,
         "silver_1kg": 0
       }
     },
@@ -172,9 +172,9 @@
       "buy_18k_1g": 8915,
       "silver_1kg": 155000,
       "change": {
-        "gold_24k_1g": -28,
-        "gold_22k_1g": -25,
-        "gold_18k_1g": -21,
+        "gold_24k_1g": 0,
+        "gold_22k_1g": 0,
+        "gold_18k_1g": 0,
         "silver_1kg": 0
       }
     }
