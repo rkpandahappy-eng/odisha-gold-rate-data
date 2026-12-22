@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T10:51:06+05:30",
+  "updated_at": "2026-12-22T15:01:07+05:30",
   "cities": {
     "cuttack": {
       "name_en": "Cuttack",
@@ -16,12 +16,12 @@
       "buy_24k_1g": 12211,
       "buy_22k_1g": 11194,
       "buy_18k_1g": 8812,
-      "silver_1kg": 157000,
+      "silver_1kg": 152000,
       "change": {
         "gold_24k_1g": -115,
         "gold_22k_1g": -105,
         "gold_18k_1g": -86,
-        "silver_1kg": 0
+        "silver_1kg": -5000
       }
     },
     "bhubaneswar": {
@@ -38,12 +38,12 @@
       "buy_24k_1g": 12211,
       "buy_22k_1g": 11194,
       "buy_18k_1g": 8812,
-      "silver_1kg": 157000,
+      "silver_1kg": 152000,
       "change": {
         "gold_24k_1g": -115,
         "gold_22k_1g": -105,
         "gold_18k_1g": -86,
-        "silver_1kg": 0
+        "silver_1kg": -5000
       }
     },
     "berhampur": {
@@ -60,12 +60,12 @@
       "buy_24k_1g": 12211,
       "buy_22k_1g": 11194,
       "buy_18k_1g": 8812,
-      "silver_1kg": 157000,
+      "silver_1kg": 152000,
       "change": {
         "gold_24k_1g": -115,
         "gold_22k_1g": -105,
         "gold_18k_1g": -86,
-        "silver_1kg": 0
+        "silver_1kg": -5000
       }
     },
     "sambalpur": {
@@ -82,12 +82,12 @@
       "buy_24k_1g": 12211,
       "buy_22k_1g": 11194,
       "buy_18k_1g": 8812,
-      "silver_1kg": 157000,
+      "silver_1kg": 152000,
       "change": {
         "gold_24k_1g": -115,
         "gold_22k_1g": -105,
         "gold_18k_1g": -86,
-        "silver_1kg": 0
+        "silver_1kg": -5000
       }
     },
     "balasore": {
@@ -104,12 +104,12 @@
       "buy_24k_1g": 12211,
       "buy_22k_1g": 11194,
       "buy_18k_1g": 8812,
-      "silver_1kg": 157000,
+      "silver_1kg": 152000,
       "change": {
         "gold_24k_1g": -115,
         "gold_22k_1g": -105,
         "gold_18k_1g": -86,
-        "silver_1kg": 0
+        "silver_1kg": -5000
       }
     },
     "rourkela": {
@@ -126,12 +126,12 @@
       "buy_24k_1g": 12211,
       "buy_22k_1g": 11194,
       "buy_18k_1g": 8812,
-      "silver_1kg": 157000,
+      "silver_1kg": 152000,
       "change": {
         "gold_24k_1g": -115,
         "gold_22k_1g": -105,
         "gold_18k_1g": -86,
-        "silver_1kg": 0
+        "silver_1kg": -5000
       }
     },
     "puri": {
@@ -148,12 +148,12 @@
       "buy_24k_1g": 12211,
       "buy_22k_1g": 11194,
       "buy_18k_1g": 8812,
-      "silver_1kg": 157000,
+      "silver_1kg": 152000,
       "change": {
         "gold_24k_1g": -115,
         "gold_22k_1g": -105,
         "gold_18k_1g": -86,
-        "silver_1kg": 0
+        "silver_1kg": -5000
       }
     },
     "angul": {
@@ -170,12 +170,12 @@
       "buy_24k_1g": 12211,
       "buy_22k_1g": 11194,
       "buy_18k_1g": 8812,
-      "silver_1kg": 157000,
+      "silver_1kg": 152000,
       "change": {
         "gold_24k_1g": -115,
         "gold_22k_1g": -105,
         "gold_18k_1g": -86,
-        "silver_1kg": 0
+        "silver_1kg": -5000
       }
     }
   }
